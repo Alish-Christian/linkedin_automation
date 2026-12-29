@@ -1,0 +1,17 @@
+# Secrets and login session
+.env
+session.json
+
+# Scraped data and reports
+*.csv
+analytics_report.html
+
+# Resumes and generated files
+clients/
+scratch/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

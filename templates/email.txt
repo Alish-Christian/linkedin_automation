@@ -1,0 +1,19 @@
+Subject: {role} - {name} | C2C | {work_auth}
+---
+Hi {recruiter_name},
+
+I came across your LinkedIn post for the {role} position. {hook}.
+
+Quick snapshot:
+- Experience: {experience}
+- Work authorization: {work_auth}
+- Location: {location} (Relocation: {relocation})
+- Availability: {availability}
+- Engagement: Corp-to-Corp (C2C)
+
+My tailored resume is attached. I'd be glad to share more details or set up a quick call.
+
+Best regards,
+{name}
+{phone}
+{linkedin}
